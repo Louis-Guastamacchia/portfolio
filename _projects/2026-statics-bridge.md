@@ -9,6 +9,9 @@ technologies:
 featured: false   # change to true to always show this project on your home page
 image: /assets/images/truss-bridge.png
 imagealt: Hand-drawn Pratt truss with joints labeled A through H and a 2 m height
+image: /assets/images/truss-bridge-render.png
+imagealt: 3D render of a 12 m Pratt truss pedestrian bridge spanning a gorge
+![3D render of the truss bridge]({{ '/assets/images/truss-bridge-render.png' | relative_url }})
 ---
 
 ## The problem
