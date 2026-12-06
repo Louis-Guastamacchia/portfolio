@@ -8,7 +8,7 @@ technologies:
   - Buckling Analysis
 featured: false   # change to true to always show this project on your home page
 image: /assets/images/truss-bridge-render.png
-image: /assets/images/truss-bridge.png
+imagealt: 3D render of a 12 m Pratt truss pedestrian bridge spanning a gorge
 ---
 
 ## The problem
